@@ -1,6 +1,6 @@
 cask "font-monomash-xr" do
-  version "1.0.0"
-  sha256 "8d33d3379ecc00327c59138804076c5134ac72a82decf4a8ff1cd006def09242"
+  version "1.0.1"
+  sha256 "ffdbc6757ab8bfe99bf2200f2c3aa4be703b8a9dfe731603270ac18eb9e8fb71"
 
   url "https://github.com/diroussel/monomash/releases/download/v#{version}/MonomashXR-#{version}.zip"
   name "Monomash XR"
